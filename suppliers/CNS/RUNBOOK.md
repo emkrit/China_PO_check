@@ -93,7 +93,8 @@
 ```
 **W formula** (2025 price in THB ÷ 35 → USD)
 ```
-=iferror(IF(F{r}="","",IFERROR(MODE.SNGL(FILTER(XRBUYOR1!$K:$K,(XRBUYOR1!$I:$I=F{r})*(XRBUYOR1!$X:$X=2025)))/35,AVERAGE(FILTER(XRBUYOR1!$K:$K,(XRBUYOR1!$I:$I=F{r})*(XRBUYOR1!$X:$X=2025)))/35)),"")
+=iferror(IF(F{r}="","",IFERROR(MODE.SNGL(FILTER(XRBUYOR1!$K:$K,(XRBUYOR1!$I:$I&""=F{r}&"")*(XRBUYOR1!$X:$X=2025)))/35,AVERAGE(FILTER(XRBUYOR1!$K:$K,(XRBUYOR1!$I:$I&""=F{r}&"")*(XRBUYOR1!$X:$X=2025)))/35)),"")
+*(16/12/26: compare as text (`&""`), because the new XRBUYOR1 import brings prodcode in as text.)*
 ```
 **AD formula** (the latest earlier container in CNS_Old with the same code, by container number)
 ```
