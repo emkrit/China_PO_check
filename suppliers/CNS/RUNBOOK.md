@@ -148,7 +148,9 @@ type = 1st word · loop = 2nd word · size = `W*H` · lb = number before `lbs` (
 6. **White double loop jacquard**: DLJ-WH 3.05 / 3.05. **Single loop**: SLP-WH or SLJ-WH.
 7. **Embroidery**: towel price + Repeat embroidery add-on for both Repeat and New.
 8. **Bathrobe waffle 61×50 kimono** (a/rope or s/rope, no emb): BR-WAF-61x50, 9.03 / 9.50.
-9. **Anything else** (pillow, topper, bath rug, tablecloth, slipper, belt, chest pocket…): no standard. Leave X–Z and AB blank. Note: `ไม่อยู่ใน price list (ไม่ใช่ผ้าขนหนู/เสื้อคลุม)`.
+9. **Multi-colour stripe names** (e.g. `blue-black-red`, no word "stripe" in the name): treat as a white-blue stripe, STR-WB 4.80/4.99 (Em, 17/12/26, for 21500388).
+10. **Small-order surcharge.** For an order under 500 pcs, CNS adds about USD 200 per order. They spread it across the price at roughly +1.00 USD/pc, so the expected price is Std + about 1.00. If the PO price is within that, U = `ราคาถูกต้อง`. Note it in AE: `+ sur charge สั่งน้อยกว่า 500 ผืน (200$/order ≈ +1.00$/ผืน)`. Example: 21500388 is 11.20 + 1.00 = 12.20 (Em, 17/12/26).
+11. **Anything else** (pillow, topper, bath rug, tablecloth, slipper, belt, chest pocket…): no standard. Leave X–Z and AB blank. Note: `ไม่อยู่ใน price list (ไม่ใช่ผ้าขนหนู/เสื้อคลุม)`.
 
 ### 4.3 Per-piece standard
 `Std = ROUND(rate × actual lb/dz ÷ 12, 2)` (+ embroidery). Work out both Std Repeat and Std New; they are used only for U and are not stored in their own columns.
